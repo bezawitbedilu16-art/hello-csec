@@ -3,9 +3,228 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title></title>
+    <title>Task Flow</title>
+
+    <nav>
+      <a href="Dashboard">Dashboard</a>
+      <a href="my tasks"> My tasks</a>
+      <a href="categories.html">Categories</a>
+      <a href="about.html">About</a>
+    </nav>
   </head>
   <body>
-    gg
+    <main>
+      <section>
+        <h2>User Profile</h2>
+        <p>Name: Bezawit</p>
+        <p>Email: bezawitbedilu16@gmail.com</p>
+        <p>Age: 18</p>
+      </section>
+
+      <section>
+        <h2>Dashboard Overview</h2>
+
+        <div>
+          <h3>Total Tasks</h3>
+          <p>20</p>
+        </div>
+
+        <div>
+          <h3>Completed Tasks</h3>
+          <p>12</p>
+        </div>
+
+        <div>
+          <h3>Pending Tasks</h3>
+          <p>12</p>
+        </div>
+      </section>
+
+      <form>
+        <fieldset>
+          <legend>New Task</legend>
+
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="task-title" required />
+
+          <label for="task-description">Description:</label>
+          <textarea
+            name="description"
+            id="task-description"
+            rows="4"
+          ></textarea>
+
+          <label for="due-date">Due Date:</label>
+          <input type="date" id="due-date" name="due-date" required />
+
+          <label for="priority">Priority:</label>
+          <select name="priority" id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+
+          <label for="category">Category:</label>
+          <select name="category" id="category">
+            <option value="personal">Personal</option>
+            <option value="education">Education</option>
+            <option value="work">Work</option>
+            <option value="health">Health</option>
+            <option value="others">Others</option>
+          </select>
+
+          <label for="status">Status:</label>
+          <select name="status" id="status">
+            <option value="pending">Pending</option>
+            <option value="in-progress">In Progress</option>
+            <option value="completed">Completed:</option>
+          </select>
+
+          <div>
+            <input type="checkbox" id="task-reminder" name="task-reminder" />
+            <label for="task-reminder">Task Reminder</label>
+          </div>
+
+          <button type="submit">Submit Task</button>
+        </fieldset>
+      </form>
+
+      <section>
+        <h2>My Tasks</h2>
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Done</th>
+              <th>Task Title</th>
+              <th>Description</th>
+              <th>Due Date</th>
+              <th>Priority</th>
+              <th>Category</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td><input type="checkbox" name="task1_done" /></td>
+              <td>Renew ID Card</td>
+              <td>Apply for and collect the renewed ID card</td>
+              <td>2026-12-12</td>
+              <td>Medium</td>
+              <td>others</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td><input type="checkbox" name="task2_done" checked /></td>
+              <td>Buy Groceries</td>
+              <td>Buy food and house hold items</td>
+              <td>2026-12-11</td>
+              <td>Medium</td>
+              <td>Personal</td>
+              <td>Completed</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td><input type="checkbox" name="task3_done" /></td>
+              <td>Study Html</td>
+              <td>Review forms and navigation links</td>
+              <td>2026-12-13</td>
+              <td>High</td>
+              <td>Education</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td><input type="checkbox" name="task4_done" /></td>
+              <td>Excercise</td>
+              <td>Do a 30-minute workout</td>
+              <td>2026-12-14</td>
+              <td>Low</td>
+              <td>Health</td>
+              <td>Pending</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td><input type="checkbox" name="task5_done" /></td>
+              <td>Finish project report</td>
+              <td>Complete and submit the project report</td>
+              <td>2026-12-15</td>
+              <td>High</td>
+              <td>Work</td>
+              <td>In Progress</td>
+              <td>
+                <button type="button">Edit</button>
+                <button type="button">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Search and Filter Tasks</h2>
+
+        <form>
+          <label for="task-search"> Search Tasks:</label>
+          <input
+            type="search"
+            name="task_search"
+            id="task-search"
+            placeholder="Enter task name"
+          />
+
+          <label for="task-category">Category:</label>
+          <select name="task_category" id="task-category">
+            <option value="">All Categories</option>
+            <option value="personal">Personal</option>
+            <option value="education">Education</option>
+            <option value="health">Health</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="task-status">Status:</label>
+          <select name="task_status" id="task-status">
+            <option value="">All Statuses</option>
+            <option value="pending">Pending</option>
+            <option value="in-progress">In Progress</option>
+            <option value="completed">Completed</option>
+          </select>
+
+          <button type="submit">Search</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Task Manager</p>
+
+      <p>&copy; 2026 Task Manager. All rights reserved</p>
+
+      <p>Developed by Bezawit</p>
+
+      <p>
+        Contact:
+        <a href="mailto:bezawitbedilu16@gmail.com">bezawitbedilu16@gmail.com</a>
+      </p>
+    </footer>
   </body>
 </html>
