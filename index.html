@@ -4,20 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Task Flow</title>
+
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
-    <header>
-      <img src="assets/images/task.jpg" alt="Task Flow Logo" width="50" />
+
+    <input type="checkbox" id="dark-mode-toggle" class="dark-mode-toggle">
+
+    <label for="dark-mode-toggle" class="dark-mode-label">Dark Mode</label>
+
+    <header id="header">
+      <img src="assets/images/task.jpg" alt="Task Flow Logo" class="logo" />
       <nav>
-        <a href="#dashboard">Dashboard</a>
-        <a href="#my-tasks"> My tasks</a>
-        <a href="categories.html">Categories</a>
-        <a href="about.html">About</a>
+        <a href="#dashboard" class="nav-link">Dashboard</a>
+        <a href="#my-tasks" class="nav-link"> My tasks</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section>
         <h2>User Profile</h2>
         <p>Name: Bezawit</p>
@@ -28,19 +35,24 @@
       <section id="dashboard">
         <h2>Dashboard Overview</h2>
 
-        <div>
+        <div class="dashboard-card">
           <h3>Total Tasks</h3>
           <p>20</p>
         </div>
 
-        <div>
+        <div class="dashboard-card">
           <h3>Completed Tasks</h3>
           <p>12</p>
         </div>
 
-        <div>
+        <div class="dashboard-card">
           <h3>Pending Tasks</h3>
           <p>12</p>
+        </div>
+
+        <div>
+          <h3>In Progress Tasks</h3>
+          <p>4</p>
         </div>
       </section>
 
@@ -93,7 +105,7 @@
         </fieldset>
       </form>
 
-      <section id="my-tasks">
+      <section id="my-tasks" class="task-table">
         <h2>My Tasks</h2>
 
         <table border="1">
@@ -111,7 +123,7 @@
           </thead>
 
           <tbody>
-            <tr>
+            <tr class="overdue">
               <td><input type="checkbox" name="task1_done" /></td>
               <td>Renew ID Card</td>
               <td>Apply for and collect the renewed ID card</td>
