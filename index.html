@@ -9,8 +9,7 @@
   </head>
 
   <body>
-
-    <input type="checkbox" id="dark-mode-toggle" class="dark-mode-toggle">
+    <input type="checkbox" id="dark-mode-toggle" class="dark-mode-toggle" />
 
     <label for="dark-mode-toggle" class="dark-mode-label">Dark Mode</label>
 
@@ -75,9 +74,9 @@
 
           <label for="priority">Priority:</label>
           <select name="priority" id="priority">
-            <option value="low">Low</option>
-            <option value="medium">Medium</option>
-            <option value="high">High</option>
+            <option value="low" class="priority-low">Low</option>
+            <option value="medium" class="priority-medium">Medium</option>
+            <option value="high" class="priority-high">High</option>
           </select>
 
           <label for="category">Category:</label>
@@ -91,9 +90,13 @@
 
           <label for="status">Status:</label>
           <select name="status" id="status">
-            <option value="pending">Pending</option>
-            <option value="in-progress">In Progress</option>
-            <option value="completed">Completed:</option>
+            <option value="pending" class="status-pending">Pending</option>
+            <option value="in-progress" class="status-in-progress">
+              In Progress
+            </option>
+            <option value="completed" class="status-completed">
+              Completed:
+            </option>
           </select>
 
           <div>
